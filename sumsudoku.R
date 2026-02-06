@@ -23,4 +23,4 @@ sumsudoku <- function(s,a) {
     }
 }
 
-sumsudoku(12,3)
+
